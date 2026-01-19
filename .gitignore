@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Models (large files)
+models/*.keras
+models/*.h5
+
+# Capturas de prueba
+captura_*.jpg
+
+# Dataset images (privacy)
+dataset/
+
+# Test images
+test_images/
+
+# OS
+.DS_Store
+Thumbs.db
